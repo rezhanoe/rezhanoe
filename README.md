@@ -55,7 +55,7 @@ More on the [portfolio](https://rezhanoe.com/portfolio) and [CV](https://rezhano
 ### Latest writing
 
 <!-- POSTS:START -->
-- [Building rezhanoe.com in public](https://rezhanoe.com/blog/building-rezhanoe-com) · 2026-12-11
+- [Building rezhanoe.com in public: a portfolio that tests itself](https://rezhanoe.com/blog/building-rezhanoe-com) · 2026-12-12
 <!-- POSTS:END -->
 
 All posts at **[rezhanoe.com/blog](https://rezhanoe.com/blog)**.
