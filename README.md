@@ -55,11 +55,11 @@ More on the [portfolio](https://rezhanoe.com/portfolio) and [CV](https://rezhano
 ### Latest writing
 
 <!-- POSTS:START -->
-- [Di balik pintu Vault](https://rezhanoe.com/blog/di-balik-pintu-vault) · 2026-12-21
-- [Satu kamar, dua versi](https://rezhanoe.com/blog/satu-kamar-dua-versi) · 2026-12-20
-- [Dashboard lab saya, kini sebuah kamar](https://rezhanoe.com/blog/kamar-lab-3d) · 2026-12-20
-- [20 of 22 is a fail: acceptance criteria for a local language model](https://rezhanoe.com/blog/twenty-of-twenty-two-is-a-fail) · 2026-12-20
-- [A label decides which model may read my notes](https://rezhanoe.com/blog/which-model-may-read-my-notes) · 2026-12-20
+- [Dari file Markdown menjadi peta 3D](https://rezhanoe.com/blog/dari-markdown-menjadi-peta-3d) · 2026-12-24
+- [What my personal AI lab taught me about applied AI](https://rezhanoe.com/blog/what-my-lab-taught-me) · 2026-12-23
+- [Pindah rumah dalam 32 detik](https://rezhanoe.com/blog/pindah-rumah-dalam-32-detik) · 2026-12-23
+- [Model lokal ikut ujian](https://rezhanoe.com/blog/model-lokal-ikut-ujian) · 2026-12-22
+- [13 dari 13 permintaan gagal](https://rezhanoe.com/blog/13-dari-13-permintaan-gagal) · 2026-12-22
 <!-- POSTS:END -->
 
 All posts at **[rezhanoe.com/blog](https://rezhanoe.com/blog)**.
